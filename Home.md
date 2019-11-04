@@ -1,4 +1,4 @@
-### Comando da utente normale
+##  Comando da utente normale
 ### comando `ls [opzioni] [file]`
 lista contenuto della cartella/file specificata
 ### comando `htop`
@@ -26,7 +26,7 @@ copia
 ### comando `clear`
 cancella info su schermo
 
-### Comandi da Amministratore:
+##  Comandi da Amministratore:
 ### comando `rm`
 comando per rimuovere/eliminare
 ### comando `mkdir`
