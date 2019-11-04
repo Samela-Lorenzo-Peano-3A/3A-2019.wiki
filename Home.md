@@ -1,6 +1,10 @@
 ##  Comando da utente normale
 ### comando `ls [opzioni] [file]`
 lista contenuto della cartella/file specificata
+### comando `ls -a` OPZIONE
+lista contenuto della cartella/file con più informazioni
+### comando `ls -l` OPZIONE
+stampa l'informazione di ls
 ### comando `htop`
 mostra i processi in esecuzione
 ### comando `swap`
@@ -9,8 +13,6 @@ fa vedere l'estensione della memoria ram
 mostra il processo in esecuzione
 ### comando `pwd`
 mostra il percorso della cartella di lavoro
-### comando `ls-`
-lista contenuto della cartella/file con più informazioni
 ### comando `echo`
 stampa su schermo
 ### comando `top`
