@@ -1,45 +1,45 @@
 ### Comando da utente normale
 ### comando `ls [opzioni] [file]`
 lista contenuto della cartella/file specificata
-### comando htop
+### comando `htop`
 mostra i processi in esecuzione
-### comando swap
+### comando `swap`
 fa vedere l'estensione della memoria ram
-###  comando pid
+###  comando `pid`
 mostra il processo in esecuzione
-### comando pwd
+### comando `pwd`
 mostra il percorso della cartella di lavoro
-### comando ls-
+### comando `ls-`
 lista contenuto della cartella/file con più informazioni
-### comando echo
+### comando `echo`
 stampa su schermo
-### comando top
+### comando `top`
 mostra i processi attivi
-### comando cat
+### comando `cat`
 legge ciò che scritto nel file
-### comando man
+### comando `man`
 manuale per un'istruzione
-### comando exit
+### comando `exit`
 esce dal ruolo corrente
-### comando cp
+### comando `cp`
 copia
-### comando clear
+### comando `clear`
 cancella info su schermo
 
 ### Comandi da Amministratore:
-### comando rm
+### comando `rm`
 comando per rimuovere/eliminare
-### comando mkdir
+### comando `mkdir`
 comando per creare una cartella
-### comando sudo
+### comando `sudo`
 comando per eseguire comandi da amministratore
-### comando cd
+### comando `cd`
 cambia directory
-### comando mv
+### comando `mv`
 muovi
-### comando apt install
+### comando `apt install`
 comando per installare un programma
-### comando chmod
+### comando `chmod`
 cambia percorso file
 
 
