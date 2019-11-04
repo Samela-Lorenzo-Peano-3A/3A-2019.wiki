@@ -1,13 +1,5 @@
 ### comando ls
 lista contenuto della cartella/file specificata
-### comando sudo
-comando per eseguire comandi da amministratore
-### comando rm
-comando per rimuovere/eliminare
-### comando mkdir
-comando per creare una cartella
-### comando apt install
-comando per installare un programma
 ### comando htop
 mostra i processi in esecuzione
 ### comando swap
@@ -18,8 +10,6 @@ mostra il processo in esecuzione
 mostra il percorso della cartella di lavoro
 ### comando ls-
 lista contenuto della cartella/file con più informazioni
-### comando cd
-cambia directory
 ### comando echo
 stampa su schermo
 ### comando top
@@ -32,8 +22,24 @@ manuale per un'istruzione
 esce dal ruolo corrente
 ### comando cp
 copia
-### comando mv
-muovi
 ### comando clear
 cancella info su schermo
+
+### Comandi da Amministratore:
+### comando rm
+comando per rimuovere/eliminare
+### comando mkdir
+comando per creare una cartella
+### comando sudo
+comando per eseguire comandi da amministratore
+### comando cd
+cambia directory
+### comando mv
+muovi
+### comando apt install
+comando per installare un programma
+### comando chmod
+cambia percorso file
+
+
 
