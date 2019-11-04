@@ -1,4 +1,5 @@
-### comando ls
+### Comando da utente normale
+### comando `ls [opzioni] [file]`
 lista contenuto della cartella/file specificata
 ### comando htop
 mostra i processi in esecuzione
