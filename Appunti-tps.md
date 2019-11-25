@@ -1,3 +1,4 @@
+                                                          #TPS
 
 1. Principi e teorie dell’informazione
 2. Classificazione e strutturamento dei sistemi operativi
@@ -5,16 +6,17 @@
 4. Significato di HTML/CSS 
 5. Intelligenza artificiale
 6. I calcolatori
+
 **Informazione:** tutto ciò che possiede un significato per l’uomo, come un’idea o una notizia
 che può servire nell’immediato o in un momento futuro
-File: informazione che è stata codificata in un linguaggio binario ed è memorizzata all’interno della memoria del P.C. tramite desktop o “dentro” le cartelle (Folder/Directory).
+**File:** informazione che è stata codificata in un linguaggio binario ed è memorizzata all’interno della memoria del P.C. tramite desktop o “dentro” le cartelle (Folder/Directory).
 Rappresentazione ad albero rovesciato
 Cartella (root)
    sotto cartella (rami)
      file (foglie)
 La testata del file, dove si trova un file dentro la cartella, si chiama Header
-L’hard disk carica sulla ram le informazioni del programma e la ram le comunica alla cpu
-File System: organizza i file della memoria di massa, ad albero rovesciato
+**L’hard disk** carica sulla ram le informazioni del programma e la ram le comunica alla cpu
+**File System:** organizza i file della memoria di massa, ad albero rovesciato
 Linux
 Caratteristiche:
 -È un sistema operativo multi-processing (multi-processo, può eseguire più programmi contemporanaemente).
@@ -50,7 +52,7 @@ esistono 2 tipi di comandi:
 -interni(help)
 -esterni
 
-Ciclo for(guardare file script.sh e nome.sh)
+**Ciclo for**(guardare file script.sh e nome.sh)
 Esempi: 
 1) for nome [in Parole]; do ….; done (la graffa è una pura convenzione)
 2)For NOME in Bianchi Rossi Verdi
