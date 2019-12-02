@@ -87,3 +87,19 @@ Esempi:
 	  echo $nome //il dollaro è per dare il comando
 
      done
+
+# I flussi principali:
+-In(tastiera)
+-Out(schermo)
+-Err(schermo)
+questi 3 flussi possono essere ri-diretti, per esempio in un'altra direzione(un file) al posto dello schermo
+
+per quanto riguardo l'out si fa: comando > filename.txt
+per invece l'in si fa: comando < filename
+Quando scriviamo uno script per renderlo un comando dobbiamo.
+my-script.sh x(usando la x)
+chmod +x my-script
+la **variabile** di sistema  è PATH(sempre in maiuscolo) dove va a cercare i comandi
+
+
+La Pipe:
