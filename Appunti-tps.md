@@ -84,6 +84,6 @@ Esempi:
 
      do
 
-	echo $nome //il dollaro è per dare il comando
+	  echo $nome //il dollaro è per dare il comando
 
      done
