@@ -43,6 +43,8 @@ muovi
 comando per installare un programma
 ### comando `chmod`
 cambia percorso file
+###  comando whereis
+fa vedere dove si trova echo, per esempio whereis echo
 
 
 
