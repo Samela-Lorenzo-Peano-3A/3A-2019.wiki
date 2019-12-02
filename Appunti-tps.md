@@ -101,7 +101,10 @@ my-script.sh x(usando la x)
 chmod +x my-script
 la **variabile** di sistema  è PATH(sempre in maiuscolo) dove va a cercare i comandi
 
-![](url=http://i.imgur.com/6TWRXJK.png)
+
+![](http://i.imgur.com/6TWRXJK.png)
+![](http://i.imgur.com/fUX93jR.png)
+![](http://i.imgur.com/e9PKMFn.png)
 
 
 La Pipe:
