@@ -81,6 +81,9 @@ Esempi:
 1)for nome [in Parole]; do ….; done (la graffa è una pura convenzione)
 
 2)For NOME in Bianchi Rossi Verdi
+
      do
+
 	echo $nome //il dollaro è per dare il comando
+
      done
