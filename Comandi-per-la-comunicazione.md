@@ -12,7 +12,7 @@ fa vedere i pacchetti dati inviati
 crea un collegamento client(serve ad "ascoltare" quanti client si vogliono collegare) e server per creare una comunicazioni tra 2 pc
 
 ### comando `nc -l -p "password"`
-per fare da stanza ad un utente
+per fare da stanza ad un utente, il comando "-l" manda in ascolto per una connessione in arrivo, -p per la porta
 
 ### comando `sudo su apt install figlet`
 installa il programma figlet per le figure
