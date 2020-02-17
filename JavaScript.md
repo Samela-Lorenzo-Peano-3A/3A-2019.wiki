@@ -8,7 +8,7 @@
 	<h1>Javascript</h1>
 	<p>This is Javascript 1st Lesson</p> // paragrafo
 	
-	<div>Realizzazione della lista della spesa</div> //un altro tipo di paragrafo
+	<div>Realizzazione della lista della spesa</div> //un altro tipo di paragrafo senza spazio sotto per esempio il tasto (non aggiunge elementi di formattazione come il p)
 	
 	<button onclick="aggiungi()">AGGIUNGI</button> //tasto
 	
@@ -28,3 +28,4 @@
 
 
 </html>
+inner(codice HTML all'interno
