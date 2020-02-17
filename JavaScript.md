@@ -1,0 +1,30 @@
+<html>
+
+<head>
+	<title>My First Javascript</title>
+</head>
+
+<body>
+	<h1>Javascript</h1>
+	<p>This is Javascript 1st Lesson</p>
+	
+	<div>Realizzazione della lista della spesa</div>
+	
+	<button onclick="aggiungi()">AGGIUNGI</button> //tasto
+	
+	<ul id="listaSpesa">  //fa una lista non numerata
+		<li>Pane</li>
+		<li>Marmellata</li>
+	</ul>
+	<script> //inizio script di javascript per aggiungere prodotto
+	function aggiungi(){
+		var ls = document.getElementById('listaSpesa');
+		var oggetto= prompt("Inserisci oggetto")
+		ls.innerHTML += '<li>' + oggetto + '</li>';
+		console.log(ls);
+	}
+	</script>
+</body>
+
+
+</html>
