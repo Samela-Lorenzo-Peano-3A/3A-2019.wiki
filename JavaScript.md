@@ -6,9 +6,9 @@
 
 <body>
 	<h1>Javascript</h1>
-	<p>This is Javascript 1st Lesson</p>
+	<p>This is Javascript 1st Lesson</p> // paragrafo
 	
-	<div>Realizzazione della lista della spesa</div>
+	<div>Realizzazione della lista della spesa</div> //un altro tipo di paragrafo
 	
 	<button onclick="aggiungi()">AGGIUNGI</button> //tasto
 	
@@ -23,7 +23,7 @@
 		ls.innerHTML += '<li>' + oggetto + '</li>';
 		console.log(ls);
 	}
-	</script>
+	</script> //finescript
 </body>
 
 
